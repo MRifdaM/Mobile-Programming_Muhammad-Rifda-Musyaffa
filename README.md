@@ -35,6 +35,10 @@ Setiap folder di bawah ini berisi kode, tangkapan layar (`screenshots`), dan pen
 | 07  | **Kamera**                          | Cara Menggunakan Kamera di Flutter                                              | [Lihat Codelab 09](https://github.com/MRifdaM/Mobile-Programming_Muhammad-Rifda-Musyaffa/tree/codelab09_dart) |
 | 08  | **State**                           | Cara Menerapkan State di Flutter                                                | [Lihat Codelab 10](https://github.com/MRifdaM/Mobile-Programming_Muhammad-Rifda-Musyaffa/tree/codelab10_dart) |
 | 09  | **Asyncronus**                      | Cara Menerapkan Async di Flutter                                                | [Lihat Codelab 11](https://github.com/MRifdaM/Mobile-Programming_Muhammad-Rifda-Musyaffa/tree/codelab11_dart) |
+| 10  | **State**                      | Cara Menerapkan State di Flutter                                                | [Lihat Codelab 12](https://github.com/MRifdaM/Mobile-Programming_Muhammad-Rifda-Musyaffa/tree/codelab012_dart) |
+| 11  | **Persistensi Data**                      | Cara Menerapkan Persistensi Data di Flutter                                                | [Lihat Codelab 13](https://github.com/MRifdaM/Mobile-Programming_Muhammad-Rifda-Musyaffa/tree/codelab13_dart) |
+| 12  | **Rest API**                      | Cara Menerapkan Rest API di Flutter                                                | [Lihat Codelab 14](https://github.com/MRifdaM/Mobile-Programming_Muhammad-Rifda-Musyaffa/tree/codelab14_dart) |
+
 
 
 
